@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+.farming_save.json
+.uploads/
+.screenshots/
+.trae-html-share-packages/
