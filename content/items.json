@@ -1,0 +1,5 @@
+{
+  "_meta": {"version": 1, "comment": "通用物品，含开图道具。效果标签 effect 为动作执行对接依据。"},
+  "reveal_quadrant":      {"display": "象限开图道具", "effect": "reveal_quadrant", "visibility": 1, "price": 120, "unlock_gate": 0},
+  "reveal_quadrant_plus": {"display": "高级开图道具", "effect": "reveal_quadrant", "visibility": 4, "price": 400, "unlock_gate": 20}
+}

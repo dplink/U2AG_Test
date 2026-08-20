@@ -1,0 +1,7 @@
+{
+  "farm":       {"actions": ["plant", "harvest"], "tile_icon": "田"},
+  "mine":       {"actions": ["mine"],            "tile_icon": "矿"},
+  "water":      {"actions": ["fish"],            "tile_icon": "水"},
+  "foundation": {"actions": ["build"],           "tile_icon": "基", "build_unlocked": false},
+  "void":       {"actions": [],                  "tile_icon": "?"}
+}
