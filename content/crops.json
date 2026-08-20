@@ -1,0 +1,57 @@
+{
+  "_meta": {
+    "comment": "农业 MVP 初始数值清单。成本回收比 = 售价/种子价，目标 2.25~3x 为甜蜜点。全部数值数据驱动，调数不动代码。",
+    "action_points_per_turn": 4,
+    "initial_farm_tiles": 4,
+    "retain_turns_default": 3,
+    "version": 1
+  },
+  "wheat": {
+    "display": "小麦",
+    "grows_turns": 3,
+    "seed_buy": 5,
+    "sell": 15,
+    "net": 10,
+    "roi": 3.0,
+    "retain_turns": 3,
+    "season": "any",
+    "tier": "starter",
+    "note": "新手周转款，T+3 快速理解循环"
+  },
+  "carrot": {
+    "display": "胡萝卜",
+    "grows_turns": 5,
+    "seed_buy": 12,
+    "sell": 30,
+    "net": 18,
+    "roi": 2.5,
+    "retain_turns": 4,
+    "season": "spring",
+    "tier": "mid",
+    "note": "中期款，单位收益更高"
+  },
+  "tomato": {
+    "display": "番茄",
+    "grows_turns": 7,
+    "seed_buy": 20,
+    "sell": 55,
+    "net": 35,
+    "roi": 2.75,
+    "retain_turns": 4,
+    "season": "summer",
+    "tier": "late",
+    "note": "后期款，高投入高回报，激进流"
+  },
+  "blueberry": {
+    "display": "蓝莓",
+    "grows_turns": 10,
+    "seed_buy": 40,
+    "sell": 90,
+    "net": 50,
+    "roi": 2.25,
+    "retain_turns": 5,
+    "season": "summer",
+    "tier": "endgame",
+    "note": "囤积爆款，长周期"
+  }
+}

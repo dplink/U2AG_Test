@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "comment": "商人配置。收购价 = 基础折扣（相对作物售价），回合内可浮动。全部数据驱动。",
+    "buy_discount_base": 0.75,
+    "buy_discount_high": 0.9,
+    "max_merchants_per_turn": 2,
+    "version": 1
+  },
+  "farmer_vesh": {
+    "display": "农夫薇希",
+    "buys":  {"wheat": 15, "carrot": 30},
+    "sells": {"wheat_seed": 5, "carrot_seed": 12, "reveal_quadrant": 120},
+    "rarity": "common",
+    "buy_discount": 0.8,
+    "story_id": null
+  },
+  "blacksmith": {
+    "display": "老铁匠",
+    "buys":  {"ore": 25, "tomato": 55},
+    "sells": {"tomato_seed": 20, "reveal_quadrant": 120},
+    "rarity": "rare",
+    "buy_discount": 0.85,
+    "story_id": "ore_tale_01"
+  }
+}
