@@ -60,5 +60,6 @@ def test_story_hints_guide_progression(seed):
         o = _mk(os.path.join(d, "s.json")).observe()
         assert isinstance(o["story_hints"], list) and len(o["story_hints"]) >= 1
         joined = "\n".join(o["story_hints"])
-        # 开局钱(80) < 开图道具(120)，应引导攒钱买道具开图
+        # 开局钱(80) < 开图道具(120)，应引导攒钱买最便宜的开图道具
         assert "开图" in joined and "金币" in joined
+        assert "120" in joined, "应指向最便宜的 reveal_quadrant(120) 而非 plus(400)"

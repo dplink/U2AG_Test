@@ -1,6 +1,14 @@
 # Phase 1 MVP 实现计划 — AI 原生回合制地格探索建设游戏
 
 > **For agentic workers:** 逐任务执行，用 `- [ ]` 追踪。执行时严格按计划，代码含具体实现、测试先行（TDD）、每任务提交。
+>
+> **进度快照（续跑版）**：Task 0–4 `[x]` 已提交；Task 5 进行中（测试已写好，待实现 farm.py）。当前从 Task 5 续跑。
+>
+> **体验修复补记（playtest 驱动）**：全部 Task 0–13 已完成并提交。随后依据真实 playtest 补齐协议可观测性：
+> - `protocol/state.py` 观察快照新增 `merchants`（商人价目表）、`crops`（作物参考价）、`action_points_left`、`story_hints`（目标引导）。
+> - `core/game.py` 执行响应补 `action_points_left`。
+> - 新增 `AGENT_PLAY_GUIDE.md`（游玩铁律：**禁止后台脚本批量通关，须在对话内逐决策帧展示思考**）。
+> - 回归：`pytest -q` 全绿（53 passed）。
 
 **Goal:** 用 Python 标准库交付无 GUI、纯控制台、供 LLM agent 通过命令行 JSON I/O 游玩的确定性 AI 原生游戏 MVP；核心交付物是 `protocol/` 结构化协议。
 

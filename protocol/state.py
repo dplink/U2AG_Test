@@ -40,10 +40,13 @@ def _story_hints(gs):
     from core.map_ import QUADRANTS
     content = gs.content
     items = getattr(content, "items", {}) or {}
+    # 指向最便宜、当前即可达的开图道具作为第一个目标
     reveal_price = None
     for v in items.values():
         if v.get("effect") == "reveal_quadrant":
-            reveal_price = v.get("price")
+            p = v.get("price")
+            if p is not None and (reveal_price is None or p < reveal_price):
+                reveal_price = p
     total = len(QUADRANTS)
     unlocked = len(gs.map.revealed_quadrants)
     misses = total - unlocked
