@@ -146,10 +146,12 @@ class Game:
             turn.execute_action(self.state, frame["action"], val["args"])
             self._persist()
             self._last_saved = copy.deepcopy(self.state)
+            ap_total = int(self.state.content.ap_per_turn)
             return {
                 "ok": True,
                 "turn": self.state.turn,
                 "action": frame["action"],
+                "action_points_left": max(0, ap_total - self.state.action_points_used),
                 "events": self.state.events.recent(8),
             }
         except Exception as e:
